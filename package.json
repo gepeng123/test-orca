@@ -1,0 +1,15 @@
+{
+  "name": "orca-rich-text-editor",
+  "version": "1.0.0",
+  "description": "A clean, modern, zero-dependency Rich Text Editor web application with HTML/Markdown export, local autosave, and full formatting toolbar.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
